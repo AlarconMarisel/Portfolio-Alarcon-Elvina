@@ -1,0 +1,183 @@
+body{
+    margin: 0%;
+    margin-top: 0%;
+    font-family:cursive;
+    background-color:black;
+    color: gray;
+
+}
+
+header{
+    
+    height: 10%;
+    padding-left: 0%;
+    top: 0%;
+    position: fixed;
+    width: 100%;
+    background-color:darkmagenta;
+    align-items: center;
+}
+
+.Nombre{
+
+    color:white;
+    padding-left: 5%;
+
+}
+
+.Menu{
+    display: flex;
+    gap: 2rem;
+    justify-content:right;  
+    padding-right: 5%;
+    height: 45%;
+    background-color:black;
+}
+
+a{
+    color:gray;
+    text-decoration: none;
+    font-size:20px;
+}
+
+.Imagen{
+
+    border-radius: 100px;
+    height: 400px; 
+    margin-top: 1.5%;
+    margin-left: 7%;
+   
+    
+}
+
+.CuadroImagen{
+
+    width: 410px;
+    height: 410px;
+    background-color:mediumorchid;
+    margin-top: 20%;
+    border-radius: 100px;
+
+}
+
+.SeccionUno{
+
+    width: 40%;
+    justify-items: center;
+    color:gray;
+    margin-left: 30%;
+    margin-top: 20%;
+}
+
+.SeccionDos{
+
+    width: 100%;
+    color:gray;
+    justify-items: center;
+    margin-top: 25%;
+
+}
+
+.ImagenConocimientos{
+
+    height: 100px;
+    width: 100px;
+    padding-top: 15%;
+    padding-left: 6.5%;
+}
+
+.CajaConocimientos{
+
+    width: 60%; 
+    justify-content: center;
+    
+}
+
+.SeccionTres{
+    
+    width: 100%;
+    color: gray;
+    justify-items: center;
+    margin-top: 25%;
+    margin-bottom: 10%;
+}
+
+.CajaProyectos{
+
+    width: 50%;
+    justify-items: left;
+    padding-top: 5%;
+    padding-bottom: 3%;  
+}   
+
+.ImagenProyecto{
+
+    height: 250px;
+    width: 430px;
+    padding-left: 1%;
+    padding-top: 0.5%;
+}
+
+.CajaImagenProyecto{
+
+    width: 100%;
+    background-color:slategray;
+}
+
+footer{
+
+    width: 100%;
+    background-color: slategray;
+    color: black;
+    padding-left: 0%;
+    padding-bottom: 3%; 
+    justify-items: center;
+    padding-top: 2%;
+
+}
+
+.ImagenContacto{
+
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    
+}
+
+form {
+  width: 80%; 
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 90%;
+  padding: 5px;
+  border: 0.5px solid #ccc;
+}
+
+button {
+  background-color:mediumorchid;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color:darkmagenta;
+}
