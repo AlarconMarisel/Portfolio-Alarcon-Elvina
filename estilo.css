@@ -46,7 +46,7 @@ a{
     height: 400px; 
     margin-top: 1.5%;
     margin-left: 7%;
-   
+    display: flex;
     
 }
 
@@ -57,6 +57,7 @@ a{
     background-color:mediumorchid;
     margin-top: 20%;
     border-radius: 100px;
+    display: flex;
 
 }
 
@@ -84,13 +85,14 @@ a{
     width: 100px;
     padding-top: 15%;
     padding-left: 6.5%;
+    display: flex;
 }
 
 .CajaConocimientos{
 
     width: 60%; 
     justify-content: center;
-    
+    display: flex;
 }
 
 .SeccionTres{
@@ -116,12 +118,14 @@ a{
     width: 430px;
     padding-left: 1%;
     padding-top: 0.5%;
+    display: flex;
 }
 
 .CajaImagenProyecto{
 
     width: 100%;
     background-color:slategray;
+    display: flex;
 }
 
 footer{
@@ -180,4 +184,5 @@ button {
 
 button:hover {
   background-color:darkmagenta;
+
 }
