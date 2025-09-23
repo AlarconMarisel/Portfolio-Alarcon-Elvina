@@ -118,6 +118,7 @@ a{
     width: 430px;
     padding-left: 1%;
     padding-top: 0.5%;
+    padding-bottom: 0.5%;
     display: flex;
 }
 
@@ -186,3 +187,4 @@ button:hover {
   background-color:darkmagenta;
 
 }
+
